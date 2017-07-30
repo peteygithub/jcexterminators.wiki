@@ -1,4 +1,4 @@
-So, on the technical end of this, I would normally just build a Weebly or Wordpress for my client who is a [Jersey City Exterminator](http://www.jerseycityexterminator.com). But my real objective here is to see if it is possible for a Ruby on Rails site to rank / index  in all the search engines.  I have had a lot of luck with other sites, but this site is really driving me crazy, and I need to get it ranked. 
+So, on the technical end of this, I would normally just build a Weebly or Wordpress for my client who is a [Jersey City Exterminator](http://www.jerseycityexterminators.com). But my real objective here is to see if it is possible for a Ruby on Rails site to rank / index  in all the search engines.  I have had a lot of luck with other sites, but this site is really driving me crazy, and I need to get it ranked. 
 
 The phrase ## Jersey City Exterminator is very important!
 
